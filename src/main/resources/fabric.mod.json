@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "ben10",
+  "version": "${version}",
+  "name": "Ben 10: Omnitrix",
+  "description": "Put on the Omnitrix and turn into 3D animated aliens: Heatblast, Four Arms, XLR8 and Diamondhead.",
+  "authors": ["You"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/ben10/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.ben10mod.Ben10Mod"],
+    "client": ["com.ben10mod.client.Ben10Client"]
+  },
+  "mixins": [
+    {
+      "config": "ben10.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "geckolib": ">=4.7"
+  }
+}
